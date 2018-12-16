@@ -1,0 +1,1 @@
+I think its possible reach more pitchs with TEXTMETRICA structure, but i am trying to understand all of your code. Thanks for this code its awesome
